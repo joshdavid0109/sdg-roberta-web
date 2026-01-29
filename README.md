@@ -1,14 +1,10 @@
----
-title: Sdg Analysis
-emoji: 🌖
-colorFrom: blue
-colorTo: indigo
-sdk: streamlit
-sdk_version: 1.42.0
-app_file: app.py
-pinned: false
-license: mit
-short_description: SDG analysis
----
+HOW TO USE SDG-ANALYSIS
 
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+1. Double-click 'start.bat'
+2. Wait for setup to complete
+3. A browser will open automatically (or go to http://127.0.0.1:5000)
+4. Use the interface to analyze SDG compliance
+
+REQUIREMENTS:
+- Python 3.9+
+- Internet (for downloading resources the first time)
